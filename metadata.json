@@ -1,0 +1,8 @@
+{
+  "name": "Remix TRADESWAY",
+  "description": "Discipline-First Trading Journal \u0026 Behavioral Analytics",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

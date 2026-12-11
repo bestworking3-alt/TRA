@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Outer Concentric Orbit Rings (Futuristic Cyan HUD) -->
+    <path
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.4"
+        android:pathData="M 100,10 A 90,90 0 1,1 99.9,10 Z" />
+
+    <path
+        android:strokeColor="#0EA5E9"
+        android:strokeWidth="3"
+        android:strokeAlpha="0.8"
+        android:strokeLineCap="round"
+        android:pathData="M 40,30 A 85,85 0 0,1 170,55" />
+
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.5"
+        android:strokeAlpha="0.9"
+        android:strokeLineCap="round"
+        android:pathData="M 185,100 A 85,85 0 0,1 135,178" />
+
+    <path
+        android:strokeColor="#06B6D4"
+        android:strokeWidth="3.5"
+        android:strokeAlpha="0.85"
+        android:strokeLineCap="round"
+        android:pathData="M 85,185 A 85,85 0 0,1 25,130" />
+
+    <!-- Innermost HUD Arc -->
+    <path
+        android:strokeColor="#67E8F9"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.95"
+        android:strokeLineCap="round"
+        android:pathData="M 100,22 A 78,78 0 1,1 30,120" />
+
+    <!-- Cyber Circuit Nodes / Dots -->
+    <path android:fillColor="#E0F2FE" android:pathData="M 40,30 m -3,0 a 3,3 0 1,0 6,0 a 3,3 0 1,0 -6,0" />
+    <path android:fillColor="#38BDF8" android:pathData="M 170,55 m -3,0 a 3,3 0 1,0 6,0 a 3,3 0 1,0 -6,0" />
+    <path android:fillColor="#22D3EE" android:pathData="M 185,100 m -2.5,0 a 2.5,2.5 0 1,0 5,0 a 2.5,2.5 0 1,0 -5,0" />
+    <path android:fillColor="#E0F2FE" android:pathData="M 135,178 m -3,0 a 3,3 0 1,0 6,0 a 3,3 0 1,0 -6,0" />
+    <path android:fillColor="#06B6D4" android:pathData="M 85,185 m -2.5,0 a 2.5,2.5 0 1,0 5,0 a 2.5,2.5 0 1,0 -5,0" />
+
+    <!-- Human Head Profile Contour (Left Facing) -->
+    <!-- Outer Glow Silhouette Stroke -->
+    <path
+        android:strokeColor="#0284C7"
+        android:strokeWidth="5"
+        android:strokeAlpha="0.3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 86,168 C 82,154 78,142 70,138 C 65,136 60,137 57,133 C 55,130 57,127 55,124 C 52,120 46,119 46,115 C 46,112 51,110 50,106 C 48,102 43,100 44,95 C 46,90 52,86 52,78 C 53,62 66,46 95,46 C 124,46 142,65 142,98 C 142,126 130,150 120,168" />
+
+    <!-- Main Cyan Head Silhouette Stroke -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 86,168 C 82,154 78,142 70,138 C 65,136 60,137 57,133 C 55,130 57,127 55,124 C 52,120 46,119 46,115 C 46,112 51,110 50,106 C 48,102 43,100 44,95 C 46,90 52,86 52,78 C 53,62 66,46 95,46 C 124,46 142,65 142,98 C 142,126 130,150 120,168" />
+
+    <!-- Brain Base Body (Anatomical Lobes) -->
+    <!-- Brain Outer White Silhouette Border -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="2"
+        android:pathData="M 64,84 C 64,74 72,66 82,66 C 85,60 93,56 101,56 C 109,56 116,60 120,64 C 126,63 133,68 134,74 C 137,79 135,86 133,90 C 137,95 135,102 130,105 C 125,108 122,106 118,108 C 114,112 110,118 104,119 C 97,120 92,116 88,114 C 84,116 78,116 74,112 C 68,110 64,103 66,97 C 63,93 63,88 64,84 Z" />
+
+    <!-- Brain Folds & Shading (Gyri / Sulci) -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M 72,86 C 74,80 80,76 86,76 C 92,76 96,80 97,85 C 93,87 88,86 84,88 C 80,90 77,93 72,92 C 70,89 71,87 72,86 Z" />
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M 98,72 C 102,68 108,66 114,68 C 120,70 122,76 122,81 C 117,81 113,79 108,81 C 103,83 100,80 98,72 Z" />
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M 85,94 C 90,92 96,93 101,96 C 105,98 106,103 103,107 C 98,107 94,104 90,103 C 86,102 83,98 85,94 Z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M 106,94 C 112,91 118,92 122,96 C 125,100 124,105 119,106 C 114,106 110,102 106,99 C 105,97 105,95 106,94 Z" />
+
+    <!-- Lower Cerebellum Lobe -->
+    <path
+        android:fillColor="#D8B4A6"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M 78,114 C 74,118 72,126 77,130 C 82,134 90,134 96,130 C 100,126 100,120 96,116 C 90,114 84,113 78,114 Z" />
+    <!-- Brain Stem -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M 94,124 C 95,130 92,137 90,143 C 93,144 96,140 98,136 C 100,131 101,126 98,123 Z" />
+
+    <!-- FINANCIAL STOCK CANDLESTICK CHART ACROSS THE BRAIN -->
+    <!-- Candle 1: Green (Bullish) at X=68 -->
+    <path android:strokeColor="#10B981" android:strokeWidth="1.2" android:pathData="M 69,82 L 69,106" />
+    <path android:fillColor="#10B981" android:pathData="M 67.5,88 h 3 v 12 h -3 z" />
+
+    <!-- Candle 2: Red (Bearish) at X=75 -->
+    <path android:strokeColor="#EF4444" android:strokeWidth="1.2" android:pathData="M 76,78 L 76,102" />
+    <path android:fillColor="#EF4444" android:pathData="M 74.5,83 h 3 v 14 h -3 z" />
+
+    <!-- Candle 3: Green (Bullish) at X=82 -->
+    <path android:strokeColor="#10B981" android:strokeWidth="1.2" android:pathData="M 83,72 L 83,96" />
+    <path android:fillColor="#10B981" android:pathData="M 81.5,76 h 3 v 13 h -3 z" />
+
+    <!-- Candle 4: Red (Bearish) at X=89 -->
+    <path android:strokeColor="#EF4444" android:strokeWidth="1.2" android:pathData="M 90,80 L 90,105" />
+    <path android:fillColor="#EF4444" android:pathData="M 88.5,85 h 3 v 15 h -3 z" />
+
+    <!-- Candle 5: Red (Bearish) at X=96 -->
+    <path android:strokeColor="#EF4444" android:strokeWidth="1.2" android:pathData="M 97,86 L 97,110" />
+    <path android:fillColor="#EF4444" android:pathData="M 95.5,90 h 3 v 14 h -3 z" />
+
+    <!-- Candle 6: Green (Bullish breakout) at X=103 -->
+    <path android:strokeColor="#10B981" android:strokeWidth="1.2" android:pathData="M 104,74 L 104,98" />
+    <path android:fillColor="#10B981" android:pathData="M 102.5,78 h 3 v 16 h -3 z" />
+
+    <!-- Candle 7: Green (Bullish high) at X=110 -->
+    <path android:strokeColor="#10B981" android:strokeWidth="1.2" android:pathData="M 111,68 L 111,92" />
+    <path android:fillColor="#10B981" android:pathData="M 109.5,72 h 3 v 14 h -3 z" />
+
+    <!-- Candle 8: Red (Pullback) at X=117 -->
+    <path android:strokeColor="#EF4444" android:strokeWidth="1.2" android:pathData="M 118,70 L 118,94" />
+    <path android:fillColor="#EF4444" android:pathData="M 116.5,74 h 3 v 13 h -3 z" />
+
+    <!-- Candle 9: Green (Surge) at X=124 -->
+    <path android:strokeColor="#10B981" android:strokeWidth="1.2" android:pathData="M 125,66 L 125,90" />
+    <path android:fillColor="#10B981" android:pathData="M 123.5,70 h 3 v 14 h -3 z" />
+
+    <!-- Candle 10: Red (Top Wick) at X=131 -->
+    <path android:strokeColor="#EF4444" android:strokeWidth="1.2" android:pathData="M 132,72 L 132,96" />
+    <path android:fillColor="#EF4444" android:pathData="M 130.5,76 h 3 v 12 h -3 z" />
+
+    <!-- Cyan Connecting Trend Wave Line -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 67,95 L 76,87 L 83,80 L 90,92 L 97,98 L 104,82 L 111,75 L 118,83 L 125,73 L 132,80" />
+
+</vector>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="excel_exports_cache" path="exports/" />
+    <files-path name="excel_exports_files" path="exports/" />
+    <external-files-path name="excel_exports_external" path="exports/" />
+</paths>
